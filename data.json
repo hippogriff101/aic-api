@@ -398,5 +398,14 @@
       "act": 3,
       "featured": true,
       "themes": ["responsibility", "dramatic devices"]
+    },
+    {
+      "id": 51,
+      "text": "(dryly) I don't play golf",
+      "character": "inspector",
+      "act": 1,
+      "featured": true,
+      "themes": ["social class", "capitalism"],
+      "notes": "my fav quote :pf:"
     }
 ]
