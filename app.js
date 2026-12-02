@@ -52,6 +52,16 @@ app.get('/quotes/featured/:name', (req, res) => {
   res.json(results);
 });
 
+app.get('/quotes/random/:name', (req, res) => {
+  const name = req.params.name.toLowerCase();
+  const characterQuotes = quotes.filter(quote => quote.character === name);
+  if (characterQuotes.length === 0) {
+    return res.status(404).json({ error: "This character doesn't exist!" });
+  }
+  const index = Math.floor(Math.random() * characterQuotes.length);
+  res.json(characterQuotes[index]);
+});
+
 app.get('/quotes/theme/:theme', (req, res) => {
   const results = quotes.filter(quote => quote.themes.includes(req.params.theme.toLowerCase()));
   if (results.length === 0) {

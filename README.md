@@ -16,6 +16,7 @@ Here are some scope to get started:
 |--------------------------|--------------------------------|
 | `/quotes`                | list of quotes                 |
 | `quotes/random`          | random quote                   |
+| `quotes/random/[character name]` | random quote from that character |
 | `quotes/[character name]`| all quotes from that character |
 
 ## Features
