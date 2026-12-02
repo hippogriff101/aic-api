@@ -1,7 +1,7 @@
 {
   "name": "aic-api",
-  "version": "1.1.1",
-  "description": "",
+  "version": "1.1.2",
+  "description": "The best way to get all the quotes needed for Paper 2 of the AQA GCSE English Literature exam!",
   "main": "app.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"

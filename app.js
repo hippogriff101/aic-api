@@ -30,6 +30,20 @@ app.get('/themes', (req, res) => {
   res.json(Array.from(new Set(theme)));
 });
 
+app.get('/version', (req, res) => {
+  var pjson = require('./package.json');
+  res.json(pjson.version);
+});
+
+app.get('/about', (req, res) => {
+  const description = "The best way to get all the quotes needed for Paper 2 of the AQA GCSE English Literature exam!";
+  res.json(description);
+});
+
+app.get('/help', (req, res) => {
+  res.sendFile(path.join(__dirname, 'public/openapi.yaml'));
+});
+
 // you actualy search / filters smthin 
 app.get('/quotes/:name', (req, res) => {
   const results = quotes.filter(quote => quote.character === req.params.name.toLowerCase());

@@ -54,7 +54,7 @@ If you are up for it, here are a few things you can do to help!
 
 `public/openapi.yaml`, made by Claude caues idk how to make one
 
-Claude aslso helped with debugging things!
+Claude aslso helped with debugging things and in later updates helping with boring and repetitive tasks!
 
 Formatted using `Shift` + `Alt` + `F` (on VSCode for Windows) - thought it best to note
 

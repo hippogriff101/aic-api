@@ -1,7 +1,7 @@
 openapi: 3.1.0
 info:
   title: An Inspector Calls API
-  version: 1.1.1
+  version: 1.1.2
   description: |
     Quotes from J.B. Priestley's *An Inspector Calls*, for GCSE revision.
 
@@ -13,6 +13,8 @@ tags:
     description: Get quotes, filtered in different ways
   - name: Lists
     description: Find out which characters and themes you can search for
+  - name: About
+    description: Information about the API itself
 
 paths:
   /quotes:
@@ -213,6 +215,47 @@ paths:
                 items:
                   type: string
               example: [social class, power, responsibility, gender, age and generations]
+
+  /version:
+    get:
+      tags: [About]
+      summary: Get the API version
+      description: Returns the current version of the API as a string.
+      responses:
+        '200':
+          description: The API version
+          content:
+            application/json:
+              schema:
+                type: string
+              example: 1.1.2
+
+  /about:
+    get:
+      tags: [About]
+      summary: Get a description of the API
+      description: Returns a short description of what the API is for, as a string.
+      responses:
+        '200':
+          description: A description of the API
+          content:
+            application/json:
+              schema:
+                type: string
+              example: The best way to get all the quotes needed for Paper 2 of the AQA GCSE English Literature exam!
+
+  /help:
+    get:
+      tags: [About]
+      summary: Get the API documentation
+      description: Returns this OpenAPI document as YAML.
+      responses:
+        '200':
+          description: The OpenAPI document for this API
+          content:
+            text/yaml:
+              schema:
+                type: string
 
 components:
   parameters:
