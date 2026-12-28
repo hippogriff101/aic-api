@@ -257,6 +257,49 @@ paths:
               schema:
                 type: string
 
+  /quotes/id/{id}:
+    get:
+      tags: [Quotes]
+      summary: Get a quote by ID
+      description: Returns the quote with that ID, inside a list.
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: The quote's ID number
+          schema:
+            type: integer
+          example: 16
+      responses:
+        '200':
+          description: The quote with that ID
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/QuoteList'
+        '404':
+          description: That quote doesn't exist
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error: This quote doesn't exist!
+
+  /commit:
+    get:
+      tags: [About]
+      summary: Get the current commit
+      description: Returns the short hash of the commit the site is running, or `dev` when run locally.
+      responses:
+        '200':
+          description: The short commit hash
+          content:
+            application/json:
+              schema:
+                type: string
+              example: 51e2c39
+
 components:
   parameters:
     CharacterName:
