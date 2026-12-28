@@ -37,6 +37,16 @@ app.get('/version', (req, res) => {
   res.json(pjson.version);
 });
 
+app.get('/version', (req, res) => {
+  var pjson = require('./package.json');
+  res.json(pjson.version);
+});
+
+app.get('/commit', (req, res) => {
+  const hash = process.env.VERCEL_GIT_COMMIT_SHA || 'dev';
+  res.json(hash.slice(0, 7));
+});
+
 app.get('/about', (req, res) => {
   const description = "The best way to get all the quotes needed for Paper 2 of the AQA GCSE English Literature exam!";
   res.json(description);
