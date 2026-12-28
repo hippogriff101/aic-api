@@ -1,20 +1,28 @@
+:root {
+    --bg: #4a2c20;
+    --surface: #5c3a2b;
+    --text: #ffe8d6;
+    --accent: #f0b88f;
+    --border: #cb997e;
+}
+
 body {
     text-align: center;
-    background-color: #cb997e;
-    color: #ffe8d6;
+    background-color: var(--bg);
+    color: var(--text);
     font-family: "Oldenburg", serif;
 }
 
 a,
 hr {
-    color: #ddbea9;
+    color: var(--accent);
     transition: color 0.2s ease-in-out, font-size 0.2s ease-in-out;
 
 }
 
 button {
-    background-color: #ddbea9;
-    color: #cb997e;
+    background-color: var(--accent);
+    color: var(--bg);
     border-radius: 25px;
     padding: 10px 20px;
     border: none;
@@ -34,7 +42,7 @@ a:hover {
 img {
     width: 300px;
     height: auto;
-    border: #ddbea9 solid 3px;
+    border: var(--border) solid 3px;
     transition: all 0.2s ease-in-out;
 }
 
@@ -56,7 +64,7 @@ h3 {
 }
 
 .boxed {
-    border: #ddbea9 solid 3px;
+    border: var(--border) solid 3px;
     padding: 10px;
     margin: 50px
 }
