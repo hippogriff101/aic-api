@@ -57,14 +57,6 @@ app.get('/help', (req, res) => {
 });
 
 // you actualy search / filters smthin 
-app.get('/quotes/:id', (req, res) => {
-  const results = quotes.filter(quote => quote.id === Number(req.params.id));
-  if (results.length === 0) {
-    return res.status(404).json({ error: "This quote doesn't exist!" });
-  }
-  res.json(results);
-});
-
 app.get('/quotes/:name', (req, res) => {
   const results = quotes.filter(quote => quote.character === req.params.name.toLowerCase());
   if (results.length === 0) {
@@ -82,6 +74,14 @@ app.get('/quotes/featured/:name', (req, res) => {
   const results = characterQuotes.filter(quote => quote.featured);
   if (results.length === 0) {
     return res.status(404).json({ error: "No featured quotes for this character!" });
+  }
+  res.json(results);
+});
+
+app.get('/quotes/id/:id', (req, res) => {
+  const results = quotes.filter(quote => quote.id === Number(req.params.id));
+  if (results.length === 0) {
+    return res.status(404).json({ error: "This quote doesn't exist!" });
   }
   res.json(results);
 });
