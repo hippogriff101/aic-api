@@ -17,14 +17,14 @@
 <body>
     <h1>An Inspector Calls API</h1>
     <p>The best way to get all the quotes needed for Paper 2 of the AQA GCSE English Literature exam!</p>
-    <p><span id="ver">version: </span> | commit: <code id="commit"></code></small>
-        <hr>
+    <p><span id="ver">version: </span> | commit: <code><a id="commit"></a></code></p>
+    <hr>
     <p><i>An Inspector Calls</i> is a play written by J. B Priestley, first performed in May 1945.</p>
     <p>The play follows Birling family as they learn about a lower-class woman called Eva Smith who has committed
         suicide.</p>
     <p>The play serves as a reminder of social responsibility in the post-war Britain of 1945 but is still studied by
         millions of students across the UK. Sadly, the UK Government is planning on discontinuing this text as part of
-        the GCSE curriculum next year.</p>
+        the GCSE curriculum in the future.</p>
     <a href="https://www.bbc.co.uk/bitesize/topics/zpr639q"><img src="image.png""></a>
     <div class=" boxed">
         <h2>Get a Random Quote Machine</h2>
@@ -138,17 +138,9 @@
                     return response.json();
                 })
                 .then(data => {
-                    document.getElementById("commit").textContent = data;
-                })
-                .catch(error => console.error("API request failed:", error));
-
-            fetch("/commit-url")
-                .then(response => {
-                    if (!response.ok) throw new Error(`HTTP error: ${response.status}`);
-                    return response.json();
-                })
-                .then(data => {
-                    document.getElementById('commit-url').href = 'https://github.com/hippogriff101/aic-api/commit/' + data;
+                    const link = document.getElementById("commit");
+                    link.textContent = data;
+                    link.href = 'https://github.com/hippogriff101/aic-api/commit/' + data;
                 })
                 .catch(error => console.error("API request failed:", error));
 
