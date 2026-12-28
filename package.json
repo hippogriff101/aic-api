@@ -1,6 +1,6 @@
 {
   "name": "aic-api",
-  "version": "1.1.4",
+  "version": "1.2.0",
   "description": "The best way to get all the quotes needed for Paper 2 of the AQA GCSE English Literature exam!",
   "main": "app.js",
   "scripts": {
