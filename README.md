@@ -21,13 +21,17 @@ Here are some scope to get started:
 
 ## Features
 
-- List of quotes (tagged with; character, act, theme and more), stored in `data.json`
+- **Get quotes your way:** search by character, theme, act or ID, or grab a random one
+  
+- **Featured quotes:** the key ones to learn for the exam
 
-- API endpoints to list all tags (listed above) stored in the data
-
-- API endpoints to filter quotes by character `/quotes/[name]`
-
-- Main page and documentation with custom css
+- **Use it anywhere:** CORS support, so it works from other websites
+  
+- **Built-in docs:** OpenAPI docs at `/help`
+  
+- **New look:** redesigned colours that are much easier to read
+  
+- **Live version info:** the version and commit hash show on the site
 
 ## How to run locally
 
