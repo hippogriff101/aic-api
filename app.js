@@ -1,10 +1,12 @@
 const express = require('express');
+const cors = require('cors');
 const app = express();
 const port = 3000;
 const quotes = require('./data.json');
 const path = require('path');
 
 app.use(express.static(path.join(__dirname, 'public')));
+app.use(cors());
 
 // The Big Stuff (like routes stuff /something)
 app.get('/quotes', (req, res) => {
