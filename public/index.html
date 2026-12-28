@@ -17,135 +17,145 @@
 <body>
     <h1>An Inspector Calls API</h1>
     <p>The best way to get all the quotes needed for Paper 2 of the AQA GCSE English Literature exam!</p>
-    <p id="ver">version: </p><small>commit: <span id="commit"></span></small>
-    <hr>
+    <p><span id="ver">version: </span> | commit: <code id="commit"></code></small>
+        <hr>
     <p><i>An Inspector Calls</i> is a play written by J. B Priestley, first performed in May 1945.</p>
     <p>The play follows Birling family as they learn about a lower-class woman called Eva Smith who has committed
         suicide.</p>
     <p>The play serves as a reminder of social responsibility in the post-war Britain of 1945 but is still studied by
-        millions of students across the UK.</p>
-    <a href="https://www.bbc.co.uk/bitesize/topics/zpr639q"><img
-            src="image.png""></a>
-    <div class="boxed">
+        millions of students across the UK. Sadly, the UK Government is planning on discontinuing this text as part of
+        the GCSE curriculum next year.</p>
+    <a href="https://www.bbc.co.uk/bitesize/topics/zpr639q"><img src="image.png""></a>
+    <div class=" boxed">
         <h2>Get a Random Quote Machine</h2>
         <i id="output">Your quote will appear here!</i>
         <small id="char-output"></small>
         <br><br>
         <button id="get-quote">Click here!</button>
-    </div>
-    <h2>Docs</h2>
-    <table>
-        <tr>
-            <th>Scope</th>
-            <th>What it does?</th>
-        </tr>
-        <tr>
-            <td>/quotes</td>
-            <td>Get all quotes</td>
-        </tr>
-        <tr>
-            <td>/quotes/featured</td>
-            <td>Get featured quotes</td>
-        </tr>
-        <tr>
-            <td>/quotes/random</td>
-            <td>Get a random quote</td>
-        </tr>
-        <tr>
-            <td>/quotes/{name}</td>
-            <td>Get quotes by character</td>
-        </tr>
-        <tr>
-            <td>/quotes/featured/{name}</td>
-            <td>Get featured quotes by character</td>
-        </tr>
-        <tr>
-            <td>/quotes/random/{name}</td>
-            <td>Get a random quote by character</td>
-        </tr>
-        <tr>
-            <td>/quotes/theme/{theme}</td>
-            <td>Get quotes by theme</td>
-        </tr>
-        <tr>
-            <td>/quotes/act/{act}</td>
-            <td>Get quotes by act</td>
-        </tr>
-        <tr>
-            <td>/characters</td>
-            <td>List all characters</td>
-        </tr>
-        <tr>
-            <td>/themes</td>
-            <td>List all themes</td>
-        </tr>
-        <tr>
-            <td>/version</td>
-            <td>Get the API version</td>
-        </tr>
-        <tr>
-            <td>/about</td>
-            <td>Get a description of the API</td>
-        </tr>
-        <tr>
-            <td>/help</td>
-            <td>Get the API documentation (OpenAPI YAML)</td>
-        </tr>
-    </table>
-    <br>
-    <footer class="boxed">
-        <h2>Credits</h2>
-        <p>This site and API was created by <a href="https://freddieyershon.co.uk">Freddie</a> for Hack Club's <a
-                href="https://expedition.hackclub.com/">Expedition</a>!</p>
-        <p>This sites code is fully open source on GitHub, you can find it <a
-                href="https://github.com/hippogriff101/aic-api">here</a>.</p>
-        <p>For more information, such as how to run yourself locally, check the repo's <code>README.md</code>.</p>
-        <small>Thanks for checking out this site, any questions, feel free to let me know!</small>
+        </div>
+        <h2>Docs</h2>
+        <table>
+            <tr>
+                <th>Scope</th>
+                <th>What it does?</th>
+            </tr>
+            <tr>
+                <td>/quotes</td>
+                <td>Get all quotes</td>
+            </tr>
+            <tr>
+                <td>/quotes/featured</td>
+                <td>Get featured quotes</td>
+            </tr>
+            <tr>
+                <td>/quotes/random</td>
+                <td>Get a random quote</td>
+            </tr>
+            <tr>
+                <td>/quotes/{name}</td>
+                <td>Get quotes by character</td>
+            </tr>
+            <tr>
+                <td>/quotes/featured/{name}</td>
+                <td>Get featured quotes by character</td>
+            </tr>
+            <tr>
+                <td>/quotes/random/{name}</td>
+                <td>Get a random quote by character</td>
+            </tr>
+            <tr>
+                <td>/quotes/theme/{theme}</td>
+                <td>Get quotes by theme</td>
+            </tr>
+            <tr>
+                <td>/quotes/act/{act}</td>
+                <td>Get quotes by act</td>
+            </tr>
+            <tr>
+                <td>/characters</td>
+                <td>List all characters</td>
+            </tr>
+            <tr>
+                <td>/themes</td>
+                <td>List all themes</td>
+            </tr>
+            <tr>
+                <td>/version</td>
+                <td>Get the API version</td>
+            </tr>
+            <tr>
+                <td>/about</td>
+                <td>Get a description of the API</td>
+            </tr>
+            <tr>
+                <td>/help</td>
+                <td>Get the API documentation (OpenAPI YAML)</td>
+            </tr>
+        </table>
         <br>
-    </footer>
-    <script>
-        const displayNames = {
-            mrsbirling: "mrs birling",
-            stagedirections: "stage directions",
-            birling: "mr birling"
-        };
+        <footer class="boxed">
+            <h2>Credits</h2>
+            <p>This site and API was created by <a href="https://freddieyershon.co.uk">Freddie</a> for Hack Club's <a
+                    href="https://expedition.hackclub.com/">Expedition</a>!</p>
+            <p>This sites code is fully open source on GitHub, you can find it <a
+                    href="https://github.com/hippogriff101/aic-api">here</a>.</p>
+            <p>For more information, such as how to run yourself locally, check the repo's <code>README.md</code>.</p>
+            <small>Thanks for checking out this site, any questions, feel free to let me know!</small>
+            <br>
+        </footer>
+        <script>
+            const displayNames = {
+                mrsbirling: "mrs birling",
+                stagedirections: "stage directions",
+                birling: "mr birling"
+            };
 
-        function getQuote() {
-            fetch('/quotes/random')
+            function getQuote() {
+                fetch('/quotes/random')
+                    .then(response => {
+                        if (!response.ok) throw new Error(`HTTP error: ${response.status}`);
+                        return response.json();
+                    })
+                    .then(data => {
+                        document.getElementById('output').textContent = "'" + data.text + "'";
+                        document.getElementById('char-output').textContent = displayNames[data.character] || data.character;
+                    })
+                    .catch(error => console.error("API request failed:", error));
+            }
+            fetch("/version")
                 .then(response => {
                     if (!response.ok) throw new Error(`HTTP error: ${response.status}`);
                     return response.json();
                 })
                 .then(data => {
-                    document.getElementById('output').textContent = "'" + data.text + "'";
-                    document.getElementById('char-output').textContent = displayNames[data.character] || data.character;
+                    document.getElementById("ver").textContent = 'v' + data;
                 })
                 .catch(error => console.error("API request failed:", error));
-        }
-        fetch("/version")
-        .then(response => {
-            if (!response.ok) throw new Error(`HTTP error: ${response.status}`);
-            return response.json();
-        })
-        .then(data => {
-            document.getElementById("ver").textContent = 'v' + data;
-        })
-        .catch(error => console.error("API request failed:", error));
 
-        fetch("/commit")
-        .then(response => {
-            if (!response.ok) throw new Error(`HTTP error: ${response.status}`);
-            return response.json();
-        })
-        .then(data => {
-            document.getElementById("commit").textContent = data;
-        })
-        .catch(error => console.error("API request failed:", error));
+            fetch("/commit")
+                .then(response => {
+                    if (!response.ok) throw new Error(`HTTP error: ${response.status}`);
+                    return response.json();
+                })
+                .then(data => {
+                    document.getElementById("commit").textContent = data;
+                })
+                .catch(error => console.error("API request failed:", error));
 
-        document.getElementById('get-quote').addEventListener('click', getQuote);
+            fetch("/commit-url")
+                .then(response => {
+                    if (!response.ok) throw new Error(`HTTP error: ${response.status}`);
+                    return response.json();
+                })
+                .then(data => {
+                    document.getElementById('commit-url').href = 'https://github.com/hippogriff101/aic-api/commit/' + data;
+                })
+                .catch(error => console.error("API request failed:", error));
 
-        
-    </script>
+            document.getElementById('get-quote').addEventListener('click', getQuote);
+
+
+        </script>
 </body>
 
 </html>
